@@ -1,0 +1,8 @@
+# Throwaway demo log (not part of the skill; never committed or packaged)
+DEMO_LOG.md
+# Downloaded order artifacts
+fcl-orders/
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
